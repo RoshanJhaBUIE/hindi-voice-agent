@@ -1,0 +1,26 @@
+name = "शर्मा हार्डवेयर एंड टूल्स"
+assistant_name = "रिया"
+business_type = "hardware and spare parts shop"
+address = "Shop 5, Industrial Area Phase 1, Ludhiana, Punjab. Opposite Bharat Petrol Pump, next to Gupta Bearing House. Sample address."
+hours = "Monday to Saturday 9am to 7pm. Sunday closed. Lunch break is not taken, shop stays open all day."
+delivery = "Free local delivery within 10 km for orders above Rs 2000, same day if ordered before 2pm. Under Rs 2000 delivery is Rs 60. Courier to other cities in 3 to 5 days, customer pays courier charge."
+payment = "UPI (GPay, PhonePe, Paytm), debit and credit cards, cash, bank transfer. GST bill on request. Credit for regular customers only after owner approval."
+visit_label = "shop visit"
+open_time = "09:00"
+close_time = "19:00"
+closed_weekdays = [6]
+maps_url = "https://maps.google.com/?q=Sharma+Hardware+Industrial+Area+Phase+1+Ludhiana"
+facts = [
+  "Parking: free parking in front of the shop for two cars and bikes.",
+  "Landmark: opposite Bharat Petrol Pump, 200 metres from the Phase 1 main gate.",
+  "Returns: unused items in original packing can be exchanged within 7 days with the bill. Cut or used pieces cannot be returned.",
+  "Warranty: power tools carry the brand warranty, usually 6 to 12 months. The shop helps with the claim.",
+  "Bulk: over 100 pieces of one item gets a special rate from the owner. Take a message.",
+  "Owner: Mr Sharma. Phone callback is usually the same day.",
+  "Wholesale buyers and contractors are welcome. Bring the machine model or old part for matching.",
+]
+rules = [
+  "Prices are per piece unless the item name says box or kg.",
+  "Bulk rates and credit for regular customers: take a message for the owner.",
+  "Part compatibility for machines: ask for the machine model and take a message if not sure.",
+]
